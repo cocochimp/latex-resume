@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+output/
+*.pdf
+*.jpg
+*.jpeg
+*.webp
+*.png
+!docs/assets/preview.png
+*.html
+!assets/resume-template.html
