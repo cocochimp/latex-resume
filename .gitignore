@@ -6,6 +6,6 @@ output/
 *.jpeg
 *.webp
 *.png
-!docs/assets/preview.png
+!docs/assets/preview.jpg
 *.html
 !assets/resume-template.html

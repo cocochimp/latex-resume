@@ -4,9 +4,9 @@
 
 ## 效果预览
 
-![A4 简历页头与教育经历示例，右上角为竖版 3:4 头像](docs/assets/preview.png)
+![完整技术简历示例，包含右上角 3:4 头像、教育经历、专业技能、实习经历和项目经历](docs/assets/preview.jpg)
 
-> 图中使用虚构信息和示例头像。照片可选，未添加时姓名和联系方式使用整行宽度。
+> 示例中的姓名、年龄和联系方式均为虚构信息，部分经历已打码。照片可选，未添加时页头文字占满整行。
 
 ## 怎么用
 
@@ -66,7 +66,7 @@ latex-resume/
 │   └── capture.js               # 本地 PNG 导出
 ├── scripts/embed-photo.js       # 添加、替换、移除照片
 ├── references/                  # 简历诊断、内容编写、排版与导出规范
-├── docs/assets/preview.png      # 示例预览
+├── docs/assets/preview.jpg      # 完整简历预览
 └── tests/                       # 回归测试
 ```
 
